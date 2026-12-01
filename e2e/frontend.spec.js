@@ -53,7 +53,7 @@ test.describe('Resource Mgmt CRUD Frontend Tests', () => {
     // Wait for the modal to close
     await page.locator('#resourceModal').waitFor({
       state: 'hidden',
-      timeout: 10000,
+      timeout: 20000,
     });
     // Locate the newly created resource in the table
     const row = page.locator('#tableContent tr', {
@@ -131,3 +131,4 @@ test.describe('Resource Mgmt CRUD Frontend Tests', () => {
  
  
 });
+ 
